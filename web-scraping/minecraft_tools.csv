@@ -1,0 +1,15 @@
+tool_type,tool_name,mining_efficiency,java_durability,source_url
+Pickaxe,Wooden Pickaxe,2.0,59,https://minecraft.wiki/w/Pickaxe
+Pickaxe,Stone Pickaxe,4.0,131,https://minecraft.wiki/w/Pickaxe
+Pickaxe,Copper Pickaxe,5.0,190,https://minecraft.wiki/w/Pickaxe
+Pickaxe,Iron Pickaxe,6.0,250,https://minecraft.wiki/w/Pickaxe
+Pickaxe,Diamond Pickaxe,8.0,1561,https://minecraft.wiki/w/Pickaxe
+Pickaxe,Netherite Pickaxe,9.0,2031,https://minecraft.wiki/w/Pickaxe
+Pickaxe,Golden Pickaxe,12.0,32,https://minecraft.wiki/w/Pickaxe
+Axe,Wooden Axe,2.0,59,https://minecraft.wiki/w/Axe
+Axe,Stone Axe,4.0,131,https://minecraft.wiki/w/Axe
+Axe,Copper Axe,5.0,190,https://minecraft.wiki/w/Axe
+Axe,Iron Axe,6.0,250,https://minecraft.wiki/w/Axe
+Axe,Diamond Axe,8.0,1561,https://minecraft.wiki/w/Axe
+Axe,Netherite Axe,9.0,2031,https://minecraft.wiki/w/Axe
+Axe,Golden Axe,12.0,32,https://minecraft.wiki/w/Axe
