@@ -1,0 +1,42 @@
+{
+  "research_topic": "The Lord of the Rings",
+  "match_status": "Matched by title and expected author",
+  "wikipedia": {
+    "title": "The Lord of the Rings",
+    "page_id": 29798,
+    "description": "The Lord of the Rings is a high fantasy novel written by the English author and scholar J. R. R. Tolkien. Set in Middle-earth, the epic began as a sequel to Tolkien's 1937 children's book The Hobbit but eventually developed into a much larger work. Written in stages between 1937 and 1949, The Lord of the Rings is one of the best-selling books ever written, with over 150 million copies sold.\nThe title refers to the story's main antagonist, the Dark Lord Sauron, who in an earlier age created the One Ring, allowing him to rule the other Rings of Power given to men, dwarves, and elves, in his campaign to conquer all of Middle-earth. From homely beginnings in the Shire, a hobbit land reminiscent of the English countryside, the story ranges across Middle-earth, following the quest to destroy the One Ring, seen mainly through the eyes of the hobbits Frodo, Sam, Merry, and Pippin. Aiding the hobbits are the wizard Gandalf, the men Aragorn and Boromir, the elf Legolas, and the dwarf Gimli, who unite as the Company of the Ring to rally the Free Peoples of Middle-earth against Sauron's armies and give Frodo a chance to destroy the One Ring in the fires of Mount Doom.\nTolkien drew inspiration from various influences for the story, including philology, mythology, Christianity, earlier fantasy works, and his own experiences in the First World War. Although the work is often called a trilogy, Tolkien intended it to be a single volume in a two-volume set, along with The Silmarillion. For economic reasons, it was first published over the course of a year, from 29 July 1954 to 20 October 1955, in three volumes rather than one, under the titles The Fellowship of the Ring, The Two Towers, and The Return of the King; The Silmarillion appeared only after Tolkien's death. The work is divided internally into six books, two per volume, with several appendices of chronologies, genealogies, and linguistic information. These three volumes were later published as a boxed set in 1957, and finally as a single volume in 1968, following Tolkien's original intent. \nAfter an initial mixed reception by the literary establishment, The Lord of the Rings has been the subject of extensive analysis of its themes, literary devices, and origins. It is considered one of the most influential fantasy books ever written, and has helped to create and shape the modern fantasy genre. Since release, it has been reprinted many times and translated into at least 38 languages. Its enduring popularity has led to numerous references in popular culture, the founding of many societies by fans of Tolkien's works, and the publication of many books about Tolkien and his works. It has inspired many derivative works, including paintings, music, films, television, video games, and board games. Award-winning adaptations of The Lord of the Rings have been made for radio, theatre, and film. It was named Britain's best-loved novel of all time in a 2003 poll by the BBC called The Big Read.",
+    "source": "Wikipedia",
+    "source_url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings"
+  },
+  "open_library": {
+    "title": "The Lord of the Rings",
+    "authors": [
+      "J.R.R. Tolkien"
+    ],
+    "first_publish_year": 1954,
+    "edition_count": 253,
+    "languages": [
+      "eng",
+      "kor",
+      "ger",
+      "bul",
+      "ita",
+      "spa",
+      "slo",
+      "jpn",
+      "cze",
+      "por",
+      "glg",
+      "cat",
+      "rus",
+      "tur",
+      "swe",
+      "dut",
+      "fre",
+      "pol"
+    ],
+    "work_id": "/works/OL27448W",
+    "source": "Open Library",
+    "source_url": "https://openlibrary.org/works/OL27448W"
+  }
+}
